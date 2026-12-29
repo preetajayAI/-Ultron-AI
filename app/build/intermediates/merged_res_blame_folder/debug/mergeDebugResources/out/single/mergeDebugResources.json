@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.ultron.ai.app-debug-49:/drawable_ic_launcher.xml.flat",
+        "source": "com.ultron.ai.app-main-51:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.ultron.ai.app-debug-49:/xml_network_security.xml.flat",
+        "source": "com.ultron.ai.app-main-51:/xml/network_security.xml"
+    },
+    {
+        "merged": "com.ultron.ai.app-debug-49:/drawable_ic_mic.xml.flat",
+        "source": "com.ultron.ai.app-main-51:/drawable/ic_mic.xml"
+    }
+]
